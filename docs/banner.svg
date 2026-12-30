@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120f26"/><stop offset="0.6" stop-color="#1d1740"/><stop offset="1" stop-color="#2a2159"/></linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4aa8ff"/><stop offset="1" stop-color="#9a5be0"/></linearGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.2" fill="#b9a8ff"/></pattern>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/><rect width="1280" height="320" fill="url(#dots)" opacity="0.13"/>
+  <g transform="translate(200 172) rotate(-20) scale(1.35)"><rect x="-34" y="-46" width="68" height="104" rx="14" fill="url(#cool)"/><rect x="-23" y="-84" width="46" height="40" rx="4" fill="#d9d2ff"/><rect x="-13" y="-72" width="9" height="12" fill="#1d1740"/><rect x="4" y="-72" width="9" height="12" fill="#1d1740"/><path d="M-12 -18 L16 5 L-12 28 Z" fill="#ffffff"/></g>
+  <g font-family="DejaVu Sans, Noto Sans, sans-serif">
+    <text x="380" y="148" font-size="58" font-weight="bold" fill="#ffffff">ventoy-black-theme</text>
+    <text x="383" y="198" font-size="26" fill="#d9d2ff">a dark boot menu for your Ventoy USB stick</text>
+    <text x="383" y="246" font-size="19" fill="#ffb84d">1920×1080 · 1024×768 · BIOS and UEFI · installers for Linux and Windows</text>
+  </g>
+</svg>

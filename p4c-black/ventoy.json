@@ -1,0 +1,12 @@
+{
+    "theme": {
+        "file": "/ventoy/p4c-black/theme.txt",
+        "gfxmode": "1920x1080,1024x768",
+        "ventoy_left": "74%",
+        "ventoy_top": "95%",
+        "ventoy_color": "#8f83c8",
+        "fonts": [
+            "/ventoy/p4c-black/dejavu-22.pf2"
+        ]
+    }
+}
